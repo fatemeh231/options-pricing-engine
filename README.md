@@ -42,7 +42,7 @@ Features a custom **Newton-Raphson solver** with a **Bisection fallback** to rob
 
 The codebase follows a strict separation of concerns, isolating mathematical logic from data fetching and UI layers.
 
-```text
+
 options-pricing-engine/
 ├── src/
 │   ├── __init__.py
@@ -117,9 +117,7 @@ IV range: 21.53% to 45.60%
     Vectorized NumPy Operations: The Monte Carlo engine generates and prices 50,⁭000+ paths in milliseconds using fully vectorized array operations,︉ avoiding slow Python for loops.
     Robust IV Solvers: Pure Newton-Raphson fails when Vega is near zero (deep ITM/OTM). The engine implements a hybrid Newton-Bisection algorithm to guarantee convergence.⁪
     Data Caching: The data loader automatically saves fetched Yahoo Finance data to data/raw/ to prevent API rate-limiting and ensure reproducible research.⁠
-
-📸 Visualizations
-(Optional: Add a screenshot of your 2D Heatmap or terminal output here if you want)
+	
 👨‍💻 Author
 Seyedeh Fatemeh Hosseininasab
 Quantitative Researcher & Financial Engineering Candidate
